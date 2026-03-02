@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "ApiCep.Controllers.CepController",
+    "Method": "GetCep",
+    "RelativePath": "api/Cep/{cep}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cep",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
